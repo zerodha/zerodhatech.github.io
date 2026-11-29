@@ -48,7 +48,7 @@
   language: Python
   license: Other
   name: frappe-attachments-s3
-  stars: 172
+  stars: 173
   topics: []
   updated_at: '2026-03-11T10:44:29Z'
   url: https://github.com/zerodhatech/Frappe-attachments-s3
@@ -106,7 +106,7 @@
   - google-chat
   - monitoring
   - prometheus
-  updated_at: '2026-07-29T07:57:23Z'
+  updated_at: '2026-11-24T17:40:36Z'
   url: https://github.com/mr-karan/cAlert
 - category: services
   description: Utility to extract metrics from arbitary data stores in Prometheus
@@ -144,7 +144,7 @@
   license: GNU Affero General Public License v3.0
   logo: listmonk.svg
   name: listmonk
-  stars: 24410
+  stars: 24504
   topics:
   - campaign
   - campaign-management
@@ -159,7 +159,7 @@
   - sms-gateway
   - smtp
   - transactional-emails
-  updated_at: '2026-11-15T02:16:26Z'
+  updated_at: '2026-11-28T17:23:14Z'
   url: https://github.com/knadh/listmonk
 - category: utils
   description: A CLI utility and web server for digitally signing PDFs with docsign
@@ -184,7 +184,7 @@
   language: Go
   license: MIT License
   name: koanf
-  stars: 4243
+  stars: 4249
   topics:
   - config
   - config-loader
@@ -293,7 +293,7 @@
   language: Go
   license: MIT License
   name: otpgateway
-  stars: 554
+  stars: 558
   topics:
   - email-verification
   - mobile-number-verification
@@ -342,7 +342,7 @@
   language: Go
   license: MIT License
   name: gotp
-  stars: 44
+  stars: 45
   topics: []
   updated_at: '2026-08-24T08:09:56Z'
   url: https://github.com/vividvilla/gotp
@@ -355,7 +355,7 @@
   license: MIT License
   logo: dungbeetle.svg
   name: dungbeetle
-  stars: 1290
+  stars: 1294
   topics:
   - broker-backend
   - database
@@ -387,7 +387,7 @@
   language: Go
   license: Other
   name: simples3
-  stars: 214
+  stars: 216
   topics:
   - aws
   - aws-s3
@@ -461,7 +461,7 @@
   license: MIT License
   logo: shelf.svg
   name: shelf
-  stars: 41
+  stars: 42
   topics:
   - dotfile-manager
   - dotfiles
@@ -509,7 +509,7 @@
   language: Go
   license: BSD Zero Clause License
   name: grafana-export
-  stars: 45
+  stars: 46
   topics: []
   updated_at: '2020-11-09T23:06:51Z'
   url: https://github.com/Thunderbottom/grafana-export
@@ -707,7 +707,7 @@
   language: Go
   license: MIT License
   name: kaf-relay
-  stars: 107
+  stars: 109
   topics:
   - franz-go
   - high-availability
@@ -798,7 +798,7 @@
   license: GNU Affero General Public License v3.0
   logo: libredesk.svg
   name: libredesk
-  stars: 3191
+  stars: 3227
   topics:
   - ai-agent
   - chat-widget
@@ -818,17 +818,18 @@
   - ticketing-system
   - vue
   - zendesk
-  updated_at: '2026-11-14T14:13:27Z'
+  updated_at: '2026-11-28T06:03:33Z'
   url: https://github.com/abhinavxd/libredesk
 - category: apps
-  description: Lightweight, single-binary log analytics interface for ClickHouse,
-    focused on high-performance querying and visualization
+  description: 'Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana
+    Loki: LogchefQL search, dashboards, alerts, audit log and an MCP server in a single
+    binary'
   github_uri: mr-karan/logchef
   language: Go
   license: GNU Affero General Public License v3.0
   logo: logchef.svg
   name: logchef
-  stars: 935
+  stars: 950
   topics:
   - clickhouse
   - kibana-alternative
@@ -839,7 +840,7 @@
   - opentelemetry
   - self-hosted
   - victorialogs
-  updated_at: '2026-11-20T14:29:01Z'
+  updated_at: '2026-11-26T07:20:38Z'
   url: https://github.com/mr-karan/logchef
 - category: apps
   description: An open source self-service workflow execution platform
@@ -848,7 +849,7 @@
   license: Apache License 2.0
   logo: flowctl.svg
   name: flowctl
-  stars: 352
+  stars: 355
   topics:
   - automation
   - devops
@@ -868,7 +869,7 @@
   license: Apache License 2.0
   logo: checkpost.svg
   name: checkpost
-  stars: 16
+  stars: 17
   topics:
   - compliance
   - device-management
@@ -906,14 +907,14 @@
   license: GNU Affero General Public License v3.0
   logo: hedwig.svg
   name: hedwig
-  stars: 73
+  stars: 77
   topics:
   - mail-server
   - rust
   - rust-smtp
   - smtp
   - smtp-server
-  updated_at: '2026-11-20T16:50:10Z'
+  updated_at: '2026-11-27T07:30:38Z'
   url: https://github.com/iamd3vil/hedwig
 - category: libs
   description: A Flutter plugin for Android device performance classification.
@@ -936,9 +937,9 @@
   license: GNU Affero General Public License v3.0
   logo: blobasaur.svg
   name: blobasaur
-  stars: 296
+  stars: 500
   topics: []
-  updated_at: '2026-11-20T07:28:20Z'
+  updated_at: '2026-11-28T08:05:45Z'
   url: https://github.com/iamd3vil/blobasaur
 - category: apps
   description: Whatomate is an open-source WhatsApp integration
@@ -947,7 +948,7 @@
   license: GNU Affero General Public License v3.0
   logo: whatomate.svg
   name: whatomate
-  stars: 1780
+  stars: 1792
   topics:
   - whatsapp
   - whatsapp-api
@@ -957,7 +958,7 @@
   - whatsapp-chat
   - whatsapp-voice-call
   - whatsapp-voip
-  updated_at: '2026-11-18T09:12:14Z'
+  updated_at: '2026-11-27T12:05:24Z'
   url: https://github.com/shridarpatil/whatomate
 - category: apps
   description: Proctored Exams for Frappe Framework
@@ -978,7 +979,7 @@
   license: MIT License
   logo: oore.svg
   name: oore.build
-  stars: 30
+  stars: 32
   topics:
   - ci
   - ci-cd
@@ -986,7 +987,7 @@
   - dart
   - flutter
   - rust
-  updated_at: '2026-11-18T03:55:15Z'
+  updated_at: '2026-11-25T03:54:59Z'
   url: https://github.com/devaryakjha/oore.build
 - category: utils
   description: "Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning\
@@ -996,7 +997,7 @@
   language: TypeScript
   license: MIT License
   name: hodor
-  stars: 117
+  stars: 118
   topics:
   - agent
   - ai
@@ -1060,7 +1061,7 @@
   license: GNU Affero General Public License v3.0
   logo: bureaucat.svg
   name: bureaucat
-  stars: 87
+  stars: 90
   topics:
   - approval-workflow
   - boards
@@ -1076,7 +1077,7 @@
   - task-manager
   - task-manager-app
   - todo
-  updated_at: '2026-11-18T11:59:47Z'
+  updated_at: '2026-11-28T18:51:48Z'
   url: https://github.com/bureaucatorg/bureaucat
 - category: apps
   description: Identity aware reverse proxy
@@ -1085,7 +1086,7 @@
   license: GNU Affero General Public License v3.0
   logo: torii.svg
   name: torii
-  stars: 10
+  stars: 11
   topics: []
   updated_at: '2026-09-22T07:35:33Z'
   url: https://github.com/toriigateorg/torii
