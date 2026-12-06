@@ -14,7 +14,7 @@
   language: Go
   license: Other
   name: stuffbin
-  stars: 205
+  stars: 206
   topics: []
   updated_at: '2026-11-09T06:42:40Z'
   url: https://github.com/knadh/stuffbin
@@ -35,7 +35,7 @@
   language: Go
   license: MIT License
   name: kubekutr
-  stars: 159
+  stars: 160
   topics:
   - gitops
   - kubernetes
@@ -144,7 +144,7 @@
   license: GNU Affero General Public License v3.0
   logo: listmonk.svg
   name: listmonk
-  stars: 24504
+  stars: 24585
   topics:
   - campaign
   - campaign-management
@@ -159,7 +159,7 @@
   - sms-gateway
   - smtp
   - transactional-emails
-  updated_at: '2026-11-28T17:23:14Z'
+  updated_at: '2026-12-05T11:41:12Z'
   url: https://github.com/knadh/listmonk
 - category: utils
   description: A CLI utility and web server for digitally signing PDFs with docsign
@@ -184,7 +184,7 @@
   language: Go
   license: MIT License
   name: koanf
-  stars: 4249
+  stars: 4255
   topics:
   - config
   - config-loader
@@ -208,7 +208,7 @@
   language: Go
   license: MIT License
   name: csvtotable
-  stars: 1189
+  stars: 1190
   topics:
   - cli
   - data-visualization
@@ -293,7 +293,7 @@
   language: Go
   license: MIT License
   name: otpgateway
-  stars: 558
+  stars: 559
   topics:
   - email-verification
   - mobile-number-verification
@@ -342,7 +342,7 @@
   language: Go
   license: MIT License
   name: gotp
-  stars: 45
+  stars: 44
   topics: []
   updated_at: '2026-08-24T08:09:56Z'
   url: https://github.com/vividvilla/gotp
@@ -480,7 +480,7 @@
   - vue2
   - vuejs
   - vuejs-components
-  updated_at: '2024-05-22T08:39:15Z'
+  updated_at: '2026-12-04T06:49:00Z'
   url: https://github.com/itzvinoth/slim-ui
 - category: utils
   description: AWS Cost Explorer and EC2 Instance metrics exporter for Prometheus
@@ -547,7 +547,7 @@
   license: BSD 2-Clause "Simplified" License
   logo: linkpage.svg
   name: linkpage
-  stars: 142
+  stars: 143
   topics: []
   updated_at: '2026-08-10T14:26:06Z'
   url: https://github.com/rhnvrm/linkpage
@@ -683,7 +683,7 @@
   language: Go
   license: MIT License
   name: listmonk-messenger
-  stars: 77
+  stars: 78
   topics:
   - listmonk
   - messenger
@@ -707,7 +707,7 @@
   language: Go
   license: MIT License
   name: kaf-relay
-  stars: 109
+  stars: 108
   topics:
   - franz-go
   - high-availability
@@ -798,7 +798,7 @@
   license: GNU Affero General Public License v3.0
   logo: libredesk.svg
   name: libredesk
-  stars: 3227
+  stars: 3264
   topics:
   - ai-agent
   - chat-widget
@@ -818,7 +818,7 @@
   - ticketing-system
   - vue
   - zendesk
-  updated_at: '2026-11-28T06:03:33Z'
+  updated_at: '2026-12-03T12:35:12Z'
   url: https://github.com/abhinavxd/libredesk
 - category: apps
   description: 'Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana
@@ -829,7 +829,7 @@
   license: GNU Affero General Public License v3.0
   logo: logchef.svg
   name: logchef
-  stars: 950
+  stars: 953
   topics:
   - clickhouse
   - kibana-alternative
@@ -840,7 +840,7 @@
   - opentelemetry
   - self-hosted
   - victorialogs
-  updated_at: '2026-11-26T07:20:38Z'
+  updated_at: '2026-12-05T10:29:10Z'
   url: https://github.com/mr-karan/logchef
 - category: apps
   description: An open source self-service workflow execution platform
@@ -849,7 +849,7 @@
   license: Apache License 2.0
   logo: flowctl.svg
   name: flowctl
-  stars: 355
+  stars: 354
   topics:
   - automation
   - devops
@@ -869,7 +869,7 @@
   license: Apache License 2.0
   logo: checkpost.svg
   name: checkpost
-  stars: 17
+  stars: 16
   topics:
   - compliance
   - device-management
@@ -885,7 +885,7 @@
   name: terraform-provider-warpgate
   stars: 37
   topics: []
-  updated_at: '2026-11-05T18:13:01Z'
+  updated_at: '2026-11-30T21:00:17Z'
   url: https://github.com/warp-tech/terraform-provider-warpgate
 - category: services
   description: Automate routine Nomad tasks by responding to cluster events
@@ -907,7 +907,7 @@
   license: GNU Affero General Public License v3.0
   logo: hedwig.svg
   name: hedwig
-  stars: 77
+  stars: 78
   topics:
   - mail-server
   - rust
@@ -937,9 +937,9 @@
   license: GNU Affero General Public License v3.0
   logo: blobasaur.svg
   name: blobasaur
-  stars: 500
+  stars: 517
   topics: []
-  updated_at: '2026-11-28T08:05:45Z'
+  updated_at: '2026-12-02T17:15:39Z'
   url: https://github.com/iamd3vil/blobasaur
 - category: apps
   description: Whatomate is an open-source WhatsApp integration
@@ -948,7 +948,7 @@
   license: GNU Affero General Public License v3.0
   logo: whatomate.svg
   name: whatomate
-  stars: 1792
+  stars: 1797
   topics:
   - whatsapp
   - whatsapp-api
@@ -958,7 +958,7 @@
   - whatsapp-chat
   - whatsapp-voice-call
   - whatsapp-voip
-  updated_at: '2026-11-27T12:05:24Z'
+  updated_at: '2026-12-04T09:39:54Z'
   url: https://github.com/shridarpatil/whatomate
 - category: apps
   description: Proctored Exams for Frappe Framework
@@ -979,7 +979,7 @@
   license: MIT License
   logo: oore.svg
   name: oore.build
-  stars: 32
+  stars: 31
   topics:
   - ci
   - ci-cd
@@ -987,7 +987,7 @@
   - dart
   - flutter
   - rust
-  updated_at: '2026-11-25T03:54:59Z'
+  updated_at: '2026-12-04T19:22:10Z'
   url: https://github.com/devaryakjha/oore.build
 - category: utils
   description: "Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning\
@@ -1007,7 +1007,7 @@
   - developer-tools
   - litellm
   - openhands
-  updated_at: '2026-11-09T04:54:54Z'
+  updated_at: '2026-12-05T10:29:03Z'
   url: https://github.com/mr-karan/hodor
 - category: utils
   description: Pi-native incident investigation workflow with support for private
@@ -1029,7 +1029,7 @@
   language: Go
   license: MIT License
   name: mvm
-  stars: 23
+  stars: 24
   topics:
   - docker
   - microvm
@@ -1055,13 +1055,15 @@
 - category: apps
   description: "\U0001F525\uFE0F\U0001F4DD\uFE0F\u23F0 Open-source Jira, Linear, Monday,\
     \ ClickUp, Plane alternative. BureauCat is a modern AI native project management\
-    \ platform to manage tasks, sprints, docs, and triage."
+    \ platform that ships as a single binary. Run it on a laptop, a server or a fully\
+    \ air-gapped network. Kanban boards, approval workflows, a tamper-evident audit\
+    \ log, an AI assistant and an MCP server, all free under AGPL-3.0."
   github_uri: bureaucatorg/bureaucat
   language: Go
   license: GNU Affero General Public License v3.0
   logo: bureaucat.svg
   name: bureaucat
-  stars: 90
+  stars: 98
   topics:
   - approval-workflow
   - boards
@@ -1071,13 +1073,15 @@
   - kanban
   - postgresql
   - project-management
+  - project-management-system
   - project-planning
+  - self-hosted
   - task
   - task-management
   - task-manager
   - task-manager-app
   - todo
-  updated_at: '2026-11-28T18:51:48Z'
+  updated_at: '2026-12-05T20:52:56Z'
   url: https://github.com/bureaucatorg/bureaucat
 - category: apps
   description: Identity aware reverse proxy
