@@ -156,14 +156,14 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;3757&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;5480&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
                     &lt;p&gt;Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.&lt;/p&gt;
                     &lt;div class=&quot;project-meta&quot;&gt;
                         &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 12, 2026&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 19, 2026&lt;/span&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
@@ -175,64 +175,18 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
             &lt;li class=&quot;item&quot;&gt;
                 &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/devaryakjha/oore.build&quot;&gt;oore&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;31&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Rust&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;Self-hosted, Flutter-first mobile CI and internal app distribution platform.&lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 12, 2026&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                    &lt;a href=&quot;https://github.com/devaryakjha/oore.build&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/oore.svg&quot; alt=&quot;oore logo&quot;&gt;&lt;/a&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/mr-karan/logchef&quot;&gt;logchef&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;953&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana Loki: LogchefQL search, dashboards, alerts, audit log and an MCP server in a single binary&lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 11, 2026&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                    &lt;a href=&quot;https://github.com/mr-karan/logchef&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/logchef.svg&quot; alt=&quot;logchef logo&quot;&gt;&lt;/a&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
                     &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/shridarpatil/whatomate&quot;&gt;whatomate&lt;/a&gt;&lt;/h3&gt;
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;1804&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;1816&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
                     &lt;p&gt;Whatomate is an open-source WhatsApp integration&lt;/p&gt;
                     &lt;div class=&quot;project-meta&quot;&gt;
                         &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 11, 2026&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 19, 2026&lt;/span&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
@@ -244,18 +198,41 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
             &lt;li class=&quot;item&quot;&gt;
                 &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/knadh/listmonk&quot;&gt;listmonk&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;24761&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.&lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 19, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                    &lt;a href=&quot;https://github.com/knadh/listmonk&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/listmonk.svg&quot; alt=&quot;listmonk logo&quot;&gt;&lt;/a&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
                     &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/bureaucatorg/bureaucat&quot;&gt;bureaucat&lt;/a&gt;&lt;/h3&gt;
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;108&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;112&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
                     &lt;p&gt;🔥️📝️⏰ Open-source Jira, Linear, Monday, ClickUp, Plane alternative. BureauCat is a modern AI native project management platform that ships as a single binary. Run it on a laptop, a server or a fully air-gapped network. Kanban boards, approval workflows, a tamper-evident audit log, an AI assistant and an MCP server, all free under AGPL-3.0.&lt;/p&gt;
                     &lt;div class=&quot;project-meta&quot;&gt;
                         &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 11, 2026&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 17, 2026&lt;/span&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
@@ -267,18 +244,64 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
             &lt;li class=&quot;item&quot;&gt;
                 &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/mr-karan/logchef&quot;&gt;logchef&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;959&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana Loki: LogchefQL search, dashboards, alerts, audit log and an MCP server in a single binary&lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 17, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                    &lt;a href=&quot;https://github.com/mr-karan/logchef&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/logchef.svg&quot; alt=&quot;logchef logo&quot;&gt;&lt;/a&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/devaryakjha/oore.build&quot;&gt;oore&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;32&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Rust&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;Self-hosted, Flutter-first mobile CI and internal app distribution platform.&lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 16, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                    &lt;a href=&quot;https://github.com/devaryakjha/oore.build&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/oore.svg&quot; alt=&quot;oore logo&quot;&gt;&lt;/a&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
                     &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/cvhariharan/flowctl&quot;&gt;flowctl&lt;/a&gt;&lt;/h3&gt;
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;356&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;357&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
                     &lt;p&gt;An open source self-service workflow execution platform&lt;/p&gt;
                     &lt;div class=&quot;project-meta&quot;&gt;
                         &lt;span aria-label=&quot;License&quot;&gt;Apache License 2.0&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 11, 2026&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 14, 2026&lt;/span&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
@@ -294,7 +317,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;72&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;71&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;JavaScript&lt;/span&gt;
                     &lt;/p&gt;
@@ -307,29 +330,6 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                 &lt;div class=&quot;logo&quot;&gt;
                     
                     &lt;a href=&quot;https://github.com/lebmatter/exampro&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/exampro.png&quot; alt=&quot;exampro logo&quot;&gt;&lt;/a&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/knadh/listmonk&quot;&gt;listmonk&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;24673&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.&lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;GNU Affero General Public License v3.0&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 6, 2026&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                    &lt;a href=&quot;https://github.com/knadh/listmonk&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/listmonk.svg&quot; alt=&quot;listmonk logo&quot;&gt;&lt;/a&gt;
                     
                 &lt;/div&gt;
             &lt;/li&gt;
@@ -412,11 +412,34 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
             &lt;li class=&quot;item&quot;&gt;
                 &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/knadh/sql-jobber&quot;&gt;dungbeetle&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;1296&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;A distributed job server built specifically for queuing and executing heavy SQL read jobs asynchronously. Separate out reporting layer from apps. MySQL, Postgres, ClickHouse.&lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 16, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                    &lt;a href=&quot;https://github.com/knadh/sql-jobber&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/dungbeetle.svg&quot; alt=&quot;dungbeetle logo&quot;&gt;&lt;/a&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
                     &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/iamd3vil/blobasaur&quot;&gt;blobasaur&lt;/a&gt;&lt;/h3&gt;
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;524&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;543&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Rust&lt;/span&gt;
                     &lt;/p&gt;
@@ -439,7 +462,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;37&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;38&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
@@ -460,7 +483,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;79&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;81&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Rust&lt;/span&gt;
                     &lt;/p&gt;
@@ -483,7 +506,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;214&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;215&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
@@ -494,29 +517,6 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/knadh/sql-jobber&quot;&gt;dungbeetle&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;1295&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;A distributed job server built specifically for queuing and executing heavy SQL read jobs asynchronously. Separate out reporting layer from apps. MySQL, Postgres, ClickHouse.&lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
-                        &lt;span&gt;Last updated on November 3, 2026&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                    &lt;a href=&quot;https://github.com/knadh/sql-jobber&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/dungbeetle.svg&quot; alt=&quot;dungbeetle logo&quot;&gt;&lt;/a&gt;
                     
                 &lt;/div&gt;
             &lt;/li&gt;
@@ -590,7 +590,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;560&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;561&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
@@ -681,14 +681,35 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;119&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;120&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;TypeScript&lt;/span&gt;
                     &lt;/p&gt;
                     &lt;p&gt;Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning with autonomous tool orchestration — catches bugs requiring analysis across files.&lt;/p&gt;
                     &lt;div class=&quot;project-meta&quot;&gt;
                         &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 5, 2026&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 18, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/mr-karan/nomctx&quot;&gt;nomctx&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;59&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;Faster way to switch between clusters and namespaces in nomad &lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 14, 2026&lt;/span&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
@@ -702,7 +723,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;1192&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;1194&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
@@ -838,27 +859,6 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;div class=&quot;project-meta&quot;&gt;
                         &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
                         &lt;span&gt;Last updated on August 24, 2026&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/mr-karan/nomctx&quot;&gt;nomctx&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;59&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;Faster way to switch between clusters and namespaces in nomad &lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
-                        &lt;span&gt;Last updated on August 17, 2026&lt;/span&gt;
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
@@ -1282,11 +1282,55 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
             &lt;li class=&quot;item&quot;&gt;
                 &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/devaryakjha/tagflow&quot;&gt;tagflow&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;21&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Dart&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;Native rich content runtime for Flutter apps with an HTML renderer, Markdown and live updates.&lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 17, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                    &lt;a href=&quot;https://github.com/devaryakjha/tagflow&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/tagflow.svg&quot; alt=&quot;tagflow logo&quot;&gt;&lt;/a&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
+                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/devaryakjha/anpec&quot;&gt;anpec&lt;/a&gt;&lt;/h3&gt;
+                    &lt;p class=&quot;stars&quot;&gt;
+                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
+                        &lt;span aria-label=&quot;Stars&quot;&gt;
+                            &lt;span&gt;★ &lt;small&gt;5&lt;/small&gt;&lt;/span&gt;
+                        &lt;/span&gt;
+                        &lt;span aria-label=&quot;Language&quot;&gt;Kotlin&lt;/span&gt;
+                    &lt;/p&gt;
+                    &lt;p&gt;A Flutter plugin for Android device performance classification.&lt;/p&gt;
+                    &lt;div class=&quot;project-meta&quot;&gt;
+                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
+                        &lt;span&gt;Last updated on December 13, 2026&lt;/span&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;logo&quot;&gt;
+                    
+                &lt;/div&gt;
+            &lt;/li&gt;
+            
+            &lt;li class=&quot;item&quot;&gt;
+                &lt;div class=&quot;description&quot;&gt;
                     &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/knadh/koanf&quot;&gt;koanf&lt;/a&gt;&lt;/h3&gt;
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;4258&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;4259&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
@@ -1318,29 +1362,6 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;logo&quot;&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/devaryakjha/tagflow&quot;&gt;tagflow&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;21&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Dart&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;Native rich content runtime for flutter apps, with html rendering, trusted json documents, and live content patches&lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
-                        &lt;span&gt;Last updated on December 12, 2026&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                    &lt;a href=&quot;https://github.com/devaryakjha/tagflow&quot;&gt;&lt;img src=&quot;https://zerodha.tech/static/images/projects/tagflow.svg&quot; alt=&quot;tagflow logo&quot;&gt;&lt;/a&gt;
                     
                 &lt;/div&gt;
             &lt;/li&gt;
@@ -1538,27 +1559,6 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
             &lt;li class=&quot;item&quot;&gt;
                 &lt;div class=&quot;description&quot;&gt;
-                    &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/devaryakjha/anpec&quot;&gt;anpec&lt;/a&gt;&lt;/h3&gt;
-                    &lt;p class=&quot;stars&quot;&gt;
-                        &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
-                        &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;5&lt;/small&gt;&lt;/span&gt;
-                        &lt;/span&gt;
-                        &lt;span aria-label=&quot;Language&quot;&gt;Kotlin&lt;/span&gt;
-                    &lt;/p&gt;
-                    &lt;p&gt;A Flutter plugin for Android device performance classification.&lt;/p&gt;
-                    &lt;div class=&quot;project-meta&quot;&gt;
-                        &lt;span aria-label=&quot;License&quot;&gt;MIT License&lt;/span&gt;
-                        &lt;span&gt;Last updated on August 14, 2025&lt;/span&gt;
-                    &lt;/div&gt;
-                &lt;/div&gt;
-                &lt;div class=&quot;logo&quot;&gt;
-                    
-                &lt;/div&gt;
-            &lt;/li&gt;
-            
-            &lt;li class=&quot;item&quot;&gt;
-                &lt;div class=&quot;description&quot;&gt;
                     &lt;h3 class=&quot;name&quot;&gt;&lt;a href=&quot;https://github.com/srv91/trace-chart&quot;&gt;trace-chart&lt;/a&gt;&lt;/h3&gt;
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
@@ -1607,7 +1607,7 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                     &lt;p class=&quot;stars&quot;&gt;
                         &lt;img class=&quot;github&quot; width=&quot;16&quot; src=&quot;https://zerodha.tech/static/images/github.svg&quot; alt=&quot;GitHub stars&quot;&gt;
                         &lt;span aria-label=&quot;Stars&quot;&gt;
-                            &lt;span&gt;★ &lt;small&gt;97&lt;/small&gt;&lt;/span&gt;
+                            &lt;span&gt;★ &lt;small&gt;98&lt;/small&gt;&lt;/span&gt;
                         &lt;/span&gt;
                         &lt;span aria-label=&quot;Language&quot;&gt;Go&lt;/span&gt;
                     &lt;/p&gt;
@@ -1964,161 +1964,6 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
             
                 
                 
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-            
-        
-            
-                
-                
-                    
-                
-            
-        
-            
-                
-                
-                    
-                
             
         
             
@@ -2207,6 +2052,161 @@ and embedded inside Go plugins.&lt;/p&gt;</description>
                 
                 
                     
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
+                
+                    
+                
+            
+        
+            
+                
                 
             
         
