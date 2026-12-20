@@ -98,7 +98,7 @@
   language: Go
   license: MIT License
   name: calert
-  stars: 214
+  stars: 215
   topics:
   - alerting
   - alertmanager
@@ -144,7 +144,7 @@
   license: GNU Affero General Public License v3.0
   logo: listmonk.svg
   name: listmonk
-  stars: 24673
+  stars: 24761
   topics:
   - campaign
   - campaign-management
@@ -159,7 +159,7 @@
   - sms-gateway
   - smtp
   - transactional-emails
-  updated_at: '2026-12-06T02:16:40Z'
+  updated_at: '2026-12-19T02:14:51Z'
   url: https://github.com/knadh/listmonk
 - category: utils
   description: A CLI utility and web server for digitally signing PDFs with docsign
@@ -184,7 +184,7 @@
   language: Go
   license: MIT License
   name: koanf
-  stars: 4258
+  stars: 4259
   topics:
   - config
   - config-loader
@@ -208,7 +208,7 @@
   language: Go
   license: MIT License
   name: csvtotable
-  stars: 1192
+  stars: 1194
   topics:
   - cli
   - data-visualization
@@ -293,7 +293,7 @@
   language: Go
   license: MIT License
   name: otpgateway
-  stars: 560
+  stars: 561
   topics:
   - email-verification
   - mobile-number-verification
@@ -355,7 +355,7 @@
   license: MIT License
   logo: dungbeetle.svg
   name: dungbeetle
-  stars: 1295
+  stars: 1296
   topics:
   - broker-backend
   - database
@@ -368,7 +368,7 @@
   - sql
   - sql-query
   - workers
-  updated_at: '2026-11-03T10:06:05Z'
+  updated_at: '2026-12-16T08:41:23Z'
   url: https://github.com/knadh/sql-jobber
 - category: libs
   description: Pure Go LZO1Z compression and decompression library
@@ -558,7 +558,7 @@
   language: Go
   license: MIT License
   name: fastglue
-  stars: 97
+  stars: 98
   topics:
   - fastglue
   - fasthttp
@@ -642,7 +642,7 @@
   stars: 59
   topics:
   - nomad
-  updated_at: '2026-08-17T11:51:33Z'
+  updated_at: '2026-12-14T11:45:48Z'
   url: https://github.com/mr-karan/nomctx
 - category: utils
   description: Vagrant based setup for local Nomad/Consul clusters. Helpful for experimenting
@@ -752,8 +752,8 @@
   updated_at: '2026-09-10T07:06:59Z'
   url: https://github.com/mr-karan/toru
 - category: libs
-  description: Native rich content runtime for flutter apps, with html rendering,
-    trusted json documents, and live content patches
+  description: Native rich content runtime for Flutter apps with an HTML renderer,
+    Markdown and live updates.
   github_uri: devaryakjha/tagflow
   language: Dart
   license: MIT License
@@ -761,11 +761,17 @@
   name: tagflow
   stars: 21
   topics:
+  - dart
   - flutter
+  - flutter-widgets
   - html
+  - html-renderer
   - html-to-flutter
+  - markdown
+  - rich-text
+  - server-driven-ui
   - tagflow
-  updated_at: '2026-12-12T12:11:07Z'
+  updated_at: '2026-12-17T21:20:55Z'
   url: https://github.com/devaryakjha/tagflow
 - category: libs
   description: Duckdb extension to calculate fnv hash, fnv partition bucket for a
@@ -798,7 +804,7 @@
   license: GNU Affero General Public License v3.0
   logo: libredesk.svg
   name: libredesk
-  stars: 3757
+  stars: 5480
   topics:
   - ai-agent
   - chat-widget
@@ -818,7 +824,7 @@
   - ticketing-system
   - vue
   - zendesk
-  updated_at: '2026-12-12T21:52:26Z'
+  updated_at: '2026-12-19T21:39:17Z'
   url: https://github.com/abhinavxd/libredesk
 - category: apps
   description: 'Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana
@@ -829,18 +835,27 @@
   license: GNU Affero General Public License v3.0
   logo: logchef.svg
   name: logchef
-  stars: 953
+  stars: 959
   topics:
+  - alerting
   - clickhouse
+  - grafana-loki
   - kibana-alternative
+  - log-analysis
   - log-analytics
+  - log-management
+  - log-monitoring
+  - log-viewer
   - logging
+  - logs
+  - loki
   - mcp
+  - monitoring
   - observability
   - opentelemetry
   - self-hosted
   - victorialogs
-  updated_at: '2026-12-11T12:16:34Z'
+  updated_at: '2026-12-17T08:14:49Z'
   url: https://github.com/mr-karan/logchef
 - category: apps
   description: An open source self-service workflow execution platform
@@ -849,7 +864,7 @@
   license: Apache License 2.0
   logo: flowctl.svg
   name: flowctl
-  stars: 356
+  stars: 357
   topics:
   - automation
   - devops
@@ -860,7 +875,7 @@
   - self-service
   - workflow
   - workflow-automation
-  updated_at: '2026-12-11T05:50:47Z'
+  updated_at: '2026-12-14T10:51:44Z'
   url: https://github.com/cvhariharan/flowctl
 - category: apps
   description: An open source osquery manager
@@ -883,7 +898,7 @@
   github_uri: warp-tech/terraform-provider-warpgate
   language: Go
   name: terraform-provider-warpgate
-  stars: 37
+  stars: 38
   topics: []
   updated_at: '2026-11-30T21:00:17Z'
   url: https://github.com/warp-tech/terraform-provider-warpgate
@@ -907,7 +922,7 @@
   license: GNU Affero General Public License v3.0
   logo: hedwig.svg
   name: hedwig
-  stars: 79
+  stars: 81
   topics:
   - mail-server
   - rust
@@ -924,11 +939,14 @@
   name: anpec
   stars: 5
   topics:
+  - android
   - dart
-  - fluuter
+  - device-performance
+  - flutter
+  - flutter-plugin
   - mobile-app
   - performance
-  updated_at: '2025-08-14T11:39:00Z'
+  updated_at: '2026-12-13T23:38:30Z'
   url: https://github.com/devaryakjha/anpec
 - category: services
   description: A Blob store based on SQLite compatible with Redis protocol
@@ -937,7 +955,7 @@
   license: GNU Affero General Public License v3.0
   logo: blobasaur.svg
   name: blobasaur
-  stars: 524
+  stars: 543
   topics: []
   updated_at: '2026-12-12T12:11:37Z'
   url: https://github.com/iamd3vil/blobasaur
@@ -948,7 +966,7 @@
   license: GNU Affero General Public License v3.0
   logo: whatomate.svg
   name: whatomate
-  stars: 1804
+  stars: 1816
   topics:
   - whatsapp
   - whatsapp-api
@@ -958,7 +976,7 @@
   - whatsapp-chat
   - whatsapp-voice-call
   - whatsapp-voip
-  updated_at: '2026-12-11T10:55:16Z'
+  updated_at: '2026-12-19T15:24:35Z'
   url: https://github.com/shridarpatil/whatomate
 - category: apps
   description: Proctored Exams for Frappe Framework
@@ -967,7 +985,7 @@
   license: MIT License
   logo: exampro.png
   name: exampro
-  stars: 72
+  stars: 71
   topics: []
   updated_at: '2026-12-10T11:18:46Z'
   url: https://github.com/lebmatter/exampro
@@ -979,15 +997,22 @@
   license: MIT License
   logo: oore.svg
   name: oore
-  stars: 31
+  stars: 32
   topics:
+  - android
+  - app-distribution
+  - build-automation
   - ci
   - ci-cd
   - cicd
   - dart
   - flutter
+  - ios
+  - macos
+  - mobile-ci
   - rust
-  updated_at: '2026-12-12T11:21:34Z'
+  - self-hosted
+  updated_at: '2026-12-16T03:54:20Z'
   url: https://github.com/devaryakjha/oore.build
 - category: utils
   description: "Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning\
@@ -997,7 +1022,7 @@
   language: TypeScript
   license: MIT License
   name: hodor
-  stars: 119
+  stars: 120
   topics:
   - agent
   - ai
@@ -1007,7 +1032,7 @@
   - developer-tools
   - litellm
   - openhands
-  updated_at: '2026-12-05T10:29:03Z'
+  updated_at: '2026-12-18T14:06:05Z'
   url: https://github.com/mr-karan/hodor
 - category: utils
   description: Pi-native incident investigation workflow with support for private
@@ -1063,7 +1088,7 @@
   license: GNU Affero General Public License v3.0
   logo: bureaucat.svg
   name: bureaucat
-  stars: 108
+  stars: 112
   topics:
   - approval-workflow
   - boards
@@ -1081,7 +1106,7 @@
   - task-manager
   - task-manager-app
   - todo
-  updated_at: '2026-12-11T07:43:38Z'
+  updated_at: '2026-12-17T09:39:19Z'
   url: https://github.com/bureaucatorg/bureaucat
 - category: apps
   description: Identity aware reverse proxy
