@@ -14,7 +14,7 @@
   language: Go
   license: Other
   name: stuffbin
-  stars: 206
+  stars: 207
   topics: []
   updated_at: '2026-11-09T06:42:40Z'
   url: https://github.com/knadh/stuffbin
@@ -48,7 +48,7 @@
   language: Python
   license: Other
   name: frappe-attachments-s3
-  stars: 173
+  stars: 172
   topics: []
   updated_at: '2026-03-11T10:44:29Z'
   url: https://github.com/zerodhatech/Frappe-attachments-s3
@@ -144,7 +144,7 @@
   license: GNU Affero General Public License v3.0
   logo: listmonk.svg
   name: listmonk
-  stars: 24761
+  stars: 24867
   topics:
   - campaign
   - campaign-management
@@ -159,7 +159,7 @@
   - sms-gateway
   - smtp
   - transactional-emails
-  updated_at: '2026-12-19T02:14:51Z'
+  updated_at: '2026-12-26T13:06:09Z'
   url: https://github.com/knadh/listmonk
 - category: utils
   description: A CLI utility and web server for digitally signing PDFs with docsign
@@ -184,7 +184,7 @@
   language: Go
   license: MIT License
   name: koanf
-  stars: 4259
+  stars: 4262
   topics:
   - config
   - config-loader
@@ -199,7 +199,7 @@
   - toml
   - viper
   - yaml
-  updated_at: '2026-12-12T23:03:06Z'
+  updated_at: '2026-12-26T09:44:58Z'
   url: https://github.com/knadh/koanf
 - category: utils
   description: Simple command-line utility to convert CSV, TSV and Excel files into
@@ -208,7 +208,7 @@
   language: Go
   license: MIT License
   name: csvtotable
-  stars: 1194
+  stars: 1196
   topics:
   - cli
   - data-visualization
@@ -293,7 +293,7 @@
   language: Go
   license: MIT License
   name: otpgateway
-  stars: 561
+  stars: 560
   topics:
   - email-verification
   - mobile-number-verification
@@ -355,7 +355,7 @@
   license: MIT License
   logo: dungbeetle.svg
   name: dungbeetle
-  stars: 1296
+  stars: 1298
   topics:
   - broker-backend
   - database
@@ -594,7 +594,7 @@
   language: JavaScript
   license: MIT License
   name: indexed-cache
-  stars: 134
+  stars: 135
   topics:
   - bandwidth-saver
   - browser-cache
@@ -707,7 +707,7 @@
   language: Go
   license: MIT License
   name: kaf-relay
-  stars: 108
+  stars: 109
   topics:
   - franz-go
   - high-availability
@@ -771,7 +771,7 @@
   - rich-text
   - server-driven-ui
   - tagflow
-  updated_at: '2026-12-17T21:20:55Z'
+  updated_at: '2026-12-23T00:43:00Z'
   url: https://github.com/devaryakjha/tagflow
 - category: libs
   description: Duckdb extension to calculate fnv hash, fnv partition bucket for a
@@ -804,7 +804,7 @@
   license: GNU Affero General Public License v3.0
   logo: libredesk.svg
   name: libredesk
-  stars: 5480
+  stars: 5753
   topics:
   - ai-agent
   - chat-widget
@@ -824,7 +824,7 @@
   - ticketing-system
   - vue
   - zendesk
-  updated_at: '2026-12-19T21:39:17Z'
+  updated_at: '2026-12-26T10:41:14Z'
   url: https://github.com/abhinavxd/libredesk
 - category: apps
   description: 'Self-hosted log analytics for ClickHouse, VictoriaLogs and Grafana
@@ -835,7 +835,7 @@
   license: GNU Affero General Public License v3.0
   logo: logchef.svg
   name: logchef
-  stars: 959
+  stars: 969
   topics:
   - alerting
   - clickhouse
@@ -855,7 +855,7 @@
   - opentelemetry
   - self-hosted
   - victorialogs
-  updated_at: '2026-12-17T08:14:49Z'
+  updated_at: '2026-12-26T06:38:33Z'
   url: https://github.com/mr-karan/logchef
 - category: apps
   description: An open source self-service workflow execution platform
@@ -922,7 +922,7 @@
   license: GNU Affero General Public License v3.0
   logo: hedwig.svg
   name: hedwig
-  stars: 81
+  stars: 82
   topics:
   - mail-server
   - rust
@@ -957,7 +957,7 @@
   name: blobasaur
   stars: 543
   topics: []
-  updated_at: '2026-12-12T12:11:37Z'
+  updated_at: '2026-12-26T08:44:37Z'
   url: https://github.com/iamd3vil/blobasaur
 - category: apps
   description: Whatomate is an open-source WhatsApp integration
@@ -966,7 +966,7 @@
   license: GNU Affero General Public License v3.0
   logo: whatomate.svg
   name: whatomate
-  stars: 1816
+  stars: 1821
   topics:
   - whatsapp
   - whatsapp-api
@@ -976,7 +976,7 @@
   - whatsapp-chat
   - whatsapp-voice-call
   - whatsapp-voip
-  updated_at: '2026-12-19T15:24:35Z'
+  updated_at: '2026-12-21T09:55:08Z'
   url: https://github.com/shridarpatil/whatomate
 - category: apps
   description: Proctored Exams for Frappe Framework
@@ -1012,7 +1012,7 @@
   - mobile-ci
   - rust
   - self-hosted
-  updated_at: '2026-12-16T03:54:20Z'
+  updated_at: '2026-12-26T01:30:02Z'
   url: https://github.com/devaryakjha/oore.build
 - category: utils
   description: "Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning\
@@ -1022,7 +1022,7 @@
   language: TypeScript
   license: MIT License
   name: hodor
-  stars: 120
+  stars: 123
   topics:
   - agent
   - ai
@@ -1032,7 +1032,7 @@
   - developer-tools
   - litellm
   - openhands
-  updated_at: '2026-12-18T14:06:05Z'
+  updated_at: '2026-12-21T11:08:12Z'
   url: https://github.com/mr-karan/hodor
 - category: utils
   description: Pi-native incident investigation workflow with support for private
@@ -1088,7 +1088,7 @@
   license: GNU Affero General Public License v3.0
   logo: bureaucat.svg
   name: bureaucat
-  stars: 112
+  stars: 117
   topics:
   - approval-workflow
   - boards
@@ -1106,7 +1106,7 @@
   - task-manager
   - task-manager-app
   - todo
-  updated_at: '2026-12-17T09:39:19Z'
+  updated_at: '2026-12-26T08:01:03Z'
   url: https://github.com/bureaucatorg/bureaucat
 - category: apps
   description: Identity aware reverse proxy
